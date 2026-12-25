@@ -15,7 +15,7 @@ Previously C#/.NET. Based in Israel 🇮🇱
 - 🏠 **Home lab** — two Raspberry Pis running Home Assistant, Immich,
   Paperless-ngx, AdGuard and friends behind Cloudflare. Self-hosted
   and free-tier wherever possible.
-- 🏋️ Auto-booking tooling for my CrossFit box
+- 🏋️ Auto-booking tooling on Arbox and Boost, for me and my friends
 
 ### Off the keyboard
 Two dogs 🐕🐕, CrossFit, motorcycles, camping, photography.
