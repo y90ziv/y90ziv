@@ -7,7 +7,7 @@ Previously C#/.NET. Based in Israel 🇮🇱
 ### What I work with
 - **Backend:** Node.js, TypeScript, PostgreSQL, Redis, REST APIs
 - **Platform:** Kubernetes (AKS), Docker, Azure, Splunk, GitHub Actions
-- **AI tooling:** Cursor/Claude workflows, PR-review and compliance bots
+- **AI tooling:** Cursor/Claude workflows, Orca, PR-review and compliance bots
 
 ### Side projects
 - 🤝 **TouchPoint** — self-hosted, privacy-first personal CRM
